@@ -1,0 +1,23 @@
+## Interface: 16001
+## Title: QuestSync
+## Author: Avectus
+## Notes: Compares your quest log with your party's: what they're missing, what you're missing, and where each quest giver is.
+## Version: 1.0.0
+## IconTexture: Interface\GossipFrame\ActiveQuestIcon
+## AddonCompartmentFunc: QuestSync_OnAddonCompartmentClick
+## Category: Quests
+## OptionalDeps: QuestieDB, Questie, TomTom
+## SavedVariables: QuestSyncDB
+
+Libs\LibStub\LibStub.lua
+Libs\CallbackHandler-1.0\CallbackHandler-1.0.lua
+Libs\LibDataBroker-1.1\LibDataBroker-1.1.lua
+Libs\LibDBIcon-1.0\LibDBIcon-1.0.lua
+
+Core.lua
+Comm.lua
+Map.lua
+Chat.lua
+UI.lua
+Minimap.lua
+Options.lua
