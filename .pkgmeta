@@ -1,0 +1,6 @@
+package-as: QuestSync
+
+ignore:
+  - .github
+  - .luacheckrc
+  - .gitignore
